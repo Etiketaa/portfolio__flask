@@ -8,13 +8,16 @@ const navLinks = [
   { href: "#habilidades", label: "Capacidades", id: "habilidades" },
   { href: "#proyectos", label: "Proyectos", id: "proyectos" },
   { href: "#proceso", label: "Proceso", id: "proceso" },
+  { href: "/apps/", label: "Demos", id: "demos" },
 ];
 
-export default function Navbar() {
+export default function Navbar({ ruta = "inicio" }) {
   const [menuOpen, setMenuOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const [activeSection, setActiveSection] = useState("inicio");
   const [scrollProgress, setScrollProgress] = useState(0);
+
+  const fueraDelPortfolio = ruta !== "inicio";
 
   useEffect(() => {
     const sectionIds = [...navLinks.map((l) => l.id), "contacto"];
@@ -40,6 +43,14 @@ export default function Navbar() {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
+  /* Desde /apps los anclajes apuntan al inicio del portfolio. */
+  const hrefDe = (link) => {
+    if (!fueraDelPortfolio || link.href.startsWith("/")) return link.href;
+    return `/${link.href}`;
+  };
+  const esActivo = (link) =>
+    fueraDelPortfolio ? link.id === ruta : activeSection === link.id;
+
   return (
     <>
       <header
@@ -52,11 +63,11 @@ export default function Navbar() {
         <nav
           role="navigation"
           aria-label="Navegación principal"
-          className="container flex items-center justify-between h-16 md:h-20"
+          className="container flex items-center justify-between gap-4 h-16 md:h-20"
         >
           <a
-            href="#inicio"
-            className="inline-flex items-center gap-2 font-display font-black text-lg tracking-tight text-ink"
+            href={fueraDelPortfolio ? "/" : "#inicio"}
+            className="inline-flex items-center gap-2 shrink-0 whitespace-nowrap font-display font-black text-base md:text-lg tracking-tight text-ink"
           >
             <span className="flex items-center justify-center w-8 h-8 border-2 border-border bg-surface flex items-center justify-center">
               <Code2 size={18} className="text-primary" aria-hidden="true" />
@@ -64,16 +75,14 @@ export default function Navbar() {
             Franco Paredes
           </a>
 
-          <div className="hidden md:flex items-center gap-1">
+          <div className="hidden lg:flex items-center gap-1">
             {navLinks.map((link) => (
               <a
                 key={link.id}
-                href={link.href}
-                aria-current={activeSection === link.id ? "true" : undefined}
+                href={hrefDe(link)}
+                aria-current={esActivo(link) ? "true" : undefined}
                 className={`px-4 py-2 text-sm font-display font-medium brutalist-interactive ${
-                  activeSection === link.id
-                    ? "text-primary"
-                    : "text-ink-muted hover:text-ink"
+                  esActivo(link) ? "text-primary" : "text-ink-muted hover:text-ink"
                 }`}
               >
                 {link.label}
@@ -81,18 +90,26 @@ export default function Navbar() {
             ))}
           </div>
 
-          <div className="hidden md:flex items-center gap-3">
+          <div className="hidden lg:flex items-center gap-3">
             <ThemeToggle />
-            <Button
-              size="sm"
-              variant="secondary"
-              onClick={() => document.getElementById("contacto")?.scrollIntoView({ behavior: "smooth" })}
-            >
-              Contacto
-            </Button>
+            {fueraDelPortfolio ? (
+              <a href="/#contacto" className="btn-brutal btn-secondary px-4 py-2 text-sm min-h-[40px]">
+                Contacto
+              </a>
+            ) : (
+              <Button
+                size="sm"
+                variant="secondary"
+                onClick={() =>
+                  document.getElementById("contacto")?.scrollIntoView({ behavior: "smooth" })
+                }
+              >
+                Contacto
+              </Button>
+            )}
           </div>
 
-          <div className="flex md:hidden items-center gap-2">
+          <div className="flex lg:hidden items-center gap-2">
             <ThemeToggle />
             <button
               className="inline-flex items-center justify-center w-10 h-10 text-ink brutalist-interactive"
@@ -100,7 +117,6 @@ export default function Navbar() {
               aria-label={menuOpen ? "Cerrar menú" : "Abrir menú"}
               aria-expanded={menuOpen}
               aria-controls="mobile-menu"
-             
             >
               {menuOpen ? <X size={26} /> : <Menu size={26} />}
             </button>
@@ -110,7 +126,7 @@ export default function Navbar() {
 
       <div
         id="mobile-menu"
-        className={`md:hidden overflow-hidden transition-all duration-300 ease-out bg-canvas border-t border-border ${
+        className={`lg:hidden overflow-hidden transition-all duration-300 ease-out bg-canvas border-t border-border ${
           menuOpen ? "max-h-96 opacity-100" : "max-h-0 opacity-0 border-transparent"
         }`}
         role="dialog"
@@ -121,28 +137,35 @@ export default function Navbar() {
           {navLinks.map((link) => (
             <a
               key={link.id}
-              href={link.href}
+              href={hrefDe(link)}
               onClick={() => setMenuOpen(false)}
               className={`px-4 py-3 text-base font-display font-medium brutalist-interactive ${
-                activeSection === link.id
-                  ? "text-primary"
-                  : "text-ink-muted hover:text-ink"
+                esActivo(link) ? "text-primary" : "text-ink-muted hover:text-ink"
               }`}
             >
               {link.label}
             </a>
           ))}
-          <Button
-            fullWidth
-            variant="secondary"
-            className="mt-2"
-            onClick={() => {
-              setMenuOpen(false);
-              document.getElementById("contacto")?.scrollIntoView({ behavior: "smooth" });
-            }}
-          >
-            Contacto
-          </Button>
+          {fueraDelPortfolio ? (
+            <a
+              href="/#contacto"
+              className="btn-brutal btn-secondary px-4 py-3 text-base min-h-[48px] mt-2"
+            >
+              Contacto
+            </a>
+          ) : (
+            <Button
+              fullWidth
+              variant="secondary"
+              className="mt-2"
+              onClick={() => {
+                setMenuOpen(false);
+                document.getElementById("contacto")?.scrollIntoView({ behavior: "smooth" });
+              }}
+            >
+              Contacto
+            </Button>
+          )}
         </div>
       </div>
 

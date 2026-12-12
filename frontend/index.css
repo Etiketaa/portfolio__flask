@@ -120,6 +120,16 @@
   white-space: nowrap;
 }
 
+/* Variantes de color de Badge. Van después de badge-brutal para ganarle
+   en orden de cascada cuando conviven en el mismo elemento. */
+@utility badge-primary { background: var(--color-primary); }
+@utility badge-success { background: var(--color-success); }
+@utility badge-warning { background: var(--color-warning); }
+@utility badge-error {
+  background: var(--color-error);
+  color: var(--color-canvas);
+}
+
 @utility input-brutal {
   @apply brutalist-interactive;
   background: var(--color-surface);

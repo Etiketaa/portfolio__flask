@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Escribanía · Presupuesto · Franco Paredes</title>
+<meta name="description" content="Elegí lo que necesitás, el total se calcula solo y lo mandás por WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/estilos.css">
+</head>
+<body class="paleta-ciruela">
+<a class="solo-lector" href="#contenido">Ir al contenido</a>
+<header class="barra">
+  <div class="contenedor barra__interior">
+    <a class="marca" href="/apps/">
+      <span class="marca__ini" aria-hidden="true">FP</span>
+      <span class="marca__txt">Franco Paredes</span>
+    </a>
+    <span class="etiqueta">Presupuesto</span>
+    <div class="barra__accion">
+      <a class="btn btn--fantasma btn--chico barra__volver" href="/apps/" aria-label="Volver al catálogo">
+        <span aria-hidden="true">←</span>
+        <span class="barra__volver-txt">Volver al catálogo</span>
+      </a>
+    </div>
+  </div>
+</header>
+<main id="contenido" class="contenedor contenedor--angosto">
+  <section class="heroe">
+    <p class="sobre">Servicios profesionales</p>
+    <h1>Cotizá tu actos y certificaciones en 30 segundos</h1>
+    <p class="heroe__bajada">Elegí lo que necesitás, el total se calcula solo y lo mandás por WhatsApp.</p>
+    <ul class="senales"><li>Precios a la vista</li><li>Total automático</li><li>Pedido por WhatsApp</li></ul>
+  </section>
+  <div class="seccion">
+<section class="panel" data-kit="presupuesto">
+  <header class="panel__cabecera">
+    <h2 class="panel__titulo">Armá tu presupuesto</h2>
+    <p class="panel__nota">Elegí cantidades y el total se calcula solo.</p>
+  </header>
+  <section class="items" data-items>
+      <div class="item" data-precio="85000" data-nombre="Poder">
+        <span class="item__nombre">Poder</span>
+        <span class="item__precio">$ 85.000</span>
+        <div class="item__cant">
+          <button type="button" data-paso="-1" aria-label="Quitar un Poder">−</button>
+          <output aria-live="polite">0</output>
+          <button type="button" data-paso="1" aria-label="Agregar un Poder">+</button>
+        </div>
+      </div>
+      <div class="item" data-precio="420000" data-nombre="Compraventa de inmueble">
+        <span class="item__nombre">Compraventa de inmueble</span>
+        <span class="item__precio">$ 420.000</span>
+        <div class="item__cant">
+          <button type="button" data-paso="-1" aria-label="Quitar un Compraventa de inmueble">−</button>
+          <output aria-live="polite">0</output>
+          <button type="button" data-paso="1" aria-label="Agregar un Compraventa de inmueble">+</button>
+        </div>
+      </div>
+      <div class="item" data-precio="12000" data-nombre="Certificación de firma">
+        <span class="item__nombre">Certificación de firma</span>
+        <span class="item__precio">$ 12.000</span>
+        <div class="item__cant">
+          <button type="button" data-paso="-1" aria-label="Quitar un Certificación de firma">−</button>
+          <output aria-live="polite">0</output>
+          <button type="button" data-paso="1" aria-label="Agregar un Certificación de firma">+</button>
+        </div>
+      </div>
+      <div class="item" data-precio="95000" data-nombre="Acta de constatación">
+        <span class="item__nombre">Acta de constatación</span>
+        <span class="item__precio">$ 95.000</span>
+        <div class="item__cant">
+          <button type="button" data-paso="-1" aria-label="Quitar un Acta de constatación">−</button>
+          <output aria-live="polite">0</output>
+          <button type="button" data-paso="1" aria-label="Agregar un Acta de constatación">+</button>
+        </div>
+      </div>
+      <div class="item" data-precio="280000" data-nombre="Testamento">
+        <span class="item__nombre">Testamento</span>
+        <span class="item__precio">$ 280.000</span>
+        <div class="item__cant">
+          <button type="button" data-paso="-1" aria-label="Quitar un Testamento">−</button>
+          <output aria-live="polite">0</output>
+          <button type="button" data-paso="1" aria-label="Agregar un Testamento">+</button>
+        </div>
+      </div>
+  </section>
+  <ul class="lineas" data-lineas hidden></ul>
+  <footer class="total">
+    <span class="total__rotulo">Total estimado</span>
+    <span class="total__valor" data-total>$ 0</span>
+    <span class="total__detalle" data-detalle>Todavía no elegiste nada</span>
+  </footer>
+  <button type="button" class="btn btn--primario btn--bloque" data-accion-wa disabled>
+    Pedir por WhatsApp
+  </button>
+</section>
+  </div>
+  <div class="aviso">
+  <span class="aviso__punto" aria-hidden="true"></span>
+  <p>Demo con datos de ejemplo: los precios son plausibles, no cotizaciones reales.
+  Con la activación se cambian por los del negocio.</p>
+</div>
+</main>
+<footer class="pie">
+  <div class="contenedor contenedor--angosto pie__interior">
+    <span><strong>Escribanía</strong> · demo de Franco Paredes · Diseño y desarrollo</span>
+    <a href="https://wa.me/5492915275183?text=Hola%21%20Vi%20la%20demo%20de%20Escriban%C3%ADa%20%28Servicios%20profesionales%29%20y%20quiero%20la%20activaci%C3%B3n." target="_blank" rel="noopener">Pedila por WhatsApp</a>
+  </div>
+</footer>
+<script>window.__APP__ = {"marca": "Franco Paredes", "telefono": "5492915275183", "rubro": "Servicios profesionales", "vertical": "Escribanía", "kit": "presupuesto", "formula": "actos*valor+gastos", "salida": {"sufijo": "ARS", "decimales": 0, "nota": "Los sellados y tasas se calculan sobre el valor del acto."}};</script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

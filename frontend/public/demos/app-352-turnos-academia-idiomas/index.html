@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Academia de idiomas · Turnos · Franco Paredes</title>
+<meta name="description" content="Elegí servicio, día y horario. Sin ida y vuelta de mensajes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/estilos.css">
+</head>
+<body class="paleta-salvia">
+<a class="solo-lector" href="#contenido">Ir al contenido</a>
+<header class="barra">
+  <div class="contenedor barra__interior">
+    <a class="marca" href="/apps/">
+      <span class="marca__ini" aria-hidden="true">FP</span>
+      <span class="marca__txt">Franco Paredes</span>
+    </a>
+    <span class="etiqueta">Turnos</span>
+    <div class="barra__accion">
+      <a class="btn btn--fantasma btn--chico barra__volver" href="/apps/" aria-label="Volver al catálogo">
+        <span aria-hidden="true">←</span>
+        <span class="barra__volver-txt">Volver al catálogo</span>
+      </a>
+    </div>
+  </div>
+</header>
+<main id="contenido" class="contenedor contenedor--angosto">
+  <section class="heroe">
+    <p class="sobre">Educación</p>
+    <h1>Reservá tu turno en Academia de idiomas</h1>
+    <p class="heroe__bajada">Elegí servicio, día y horario. Sin ida y vuelta de mensajes.</p>
+    <ul class="senales"><li>Horarios reales</li><li>Confirmación al instante</li><li>Sin llamadas</li></ul>
+  </section>
+  <div class="seccion">
+<section class="panel" data-kit="turnos">
+  <header class="panel__cabecera">
+    <h2 class="panel__titulo">Reservá un turno</h2>
+    <p class="panel__nota">Elegí servicio, día y horario disponible.</p>
+  </header>
+  <section class="fila">
+    <div class="campo">
+      <label class="campo__etiqueta" for="servicio">Servicio</label>
+      <select class="campo__control" id="servicio" data-servicio>
+        <option value="">Elegí un servicio</option>
+        <option value="Cuota mensual">Cuota mensual</option>
+        <option value="Clase individual">Clase individual</option>
+        <option value="Curso intensivo">Curso intensivo</option>
+        <option value="Examen internacional">Examen internacional</option>
+        <option value="Material">Material</option>
+      </select>
+    </div>
+    <div class="campo">
+      <label class="campo__etiqueta" for="fecha">Fecha</label>
+      <input class="campo__control" id="fecha" type="date" data-fecha>
+    </div>
+    <div class="campo">
+      <span class="campo__etiqueta">Horario</span>
+      <div class="chips" data-horarios>
+        <button type="button" class="chip" data-horario="08:00" aria-pressed="false">08:00 hs</button>
+        <button type="button" class="chip" data-horario="09:00" aria-pressed="false">09:00 hs</button>
+        <button type="button" class="chip" data-horario="10:00" aria-pressed="false">10:00 hs</button>
+        <button type="button" class="chip" data-horario="11:00" aria-pressed="false">11:00 hs</button>
+        <button type="button" class="chip" data-horario="12:00" aria-pressed="false">12:00 hs</button>
+        <button type="button" class="chip" data-horario="13:00" aria-pressed="false">13:00 hs</button>
+        <button type="button" class="chip" data-horario="14:00" aria-pressed="false">14:00 hs</button>
+        <button type="button" class="chip" data-horario="15:00" aria-pressed="false">15:00 hs</button>
+        <button type="button" class="chip" data-horario="16:00" aria-pressed="false">16:00 hs</button>
+        <button type="button" class="chip" data-horario="17:00" aria-pressed="false">17:00 hs</button>
+      </div>
+    </div>
+  </section>
+  <p class="panel__nota" data-resumen>Elegí servicio, día y horario.</p>
+  <button type="button" class="btn btn--primario btn--bloque" data-accion-wa disabled>
+    Reservar por WhatsApp
+  </button>
+</section>
+  </div>
+  <div class="aviso">
+  <span class="aviso__punto" aria-hidden="true"></span>
+  <p>Demo con datos de ejemplo: los precios son plausibles, no cotizaciones reales.
+  Con la activación se cambian por los del negocio.</p>
+</div>
+</main>
+<footer class="pie">
+  <div class="contenedor contenedor--angosto pie__interior">
+    <span><strong>Academia de idiomas</strong> · demo de Franco Paredes · Diseño y desarrollo</span>
+    <a href="https://wa.me/5492915275183?text=Hola%21%20Vi%20la%20demo%20de%20Academia%20de%20idiomas%20%28Educaci%C3%B3n%29%20y%20quiero%20la%20activaci%C3%B3n." target="_blank" rel="noopener">Pedila por WhatsApp</a>
+  </div>
+</footer>
+<script>window.__APP__ = {"marca": "Franco Paredes", "telefono": "5492915275183", "rubro": "Educación", "vertical": "Academia de idiomas", "kit": "turnos", "formula": "meses*cuota+material", "salida": {"sufijo": "ARS", "decimales": 0, "nota": "La cuota incluye dos clases semanales de 90 minutos."}};</script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

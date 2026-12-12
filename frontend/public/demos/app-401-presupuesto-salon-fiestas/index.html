@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Salón de fiestas · Presupuesto · Franco Paredes</title>
+<meta name="description" content="Elegí lo que necesitás, el total se calcula solo y lo mandás por WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/estilos.css">
+</head>
+<body class="paleta-cielo">
+<a class="solo-lector" href="#contenido">Ir al contenido</a>
+<header class="barra">
+  <div class="contenedor barra__interior">
+    <a class="marca" href="/apps/">
+      <span class="marca__ini" aria-hidden="true">FP</span>
+      <span class="marca__txt">Franco Paredes</span>
+    </a>
+    <span class="etiqueta">Presupuesto</span>
+    <div class="barra__accion">
+      <a class="btn btn--fantasma btn--chico barra__volver" href="/apps/" aria-label="Volver al catálogo">
+        <span aria-hidden="true">←</span>
+        <span class="barra__volver-txt">Volver al catálogo</span>
+      </a>
+    </div>
+  </div>
+</header>
+<main id="contenido" class="contenedor contenedor--angosto">
+  <section class="heroe">
+    <p class="sobre">Eventos y turismo</p>
+    <h1>Cotizá tu eventos sociales en 30 segundos</h1>
+    <p class="heroe__bajada">Elegí lo que necesitás, el total se calcula solo y lo mandás por WhatsApp.</p>
+    <ul class="senales"><li>Precios a la vista</li><li>Total automático</li><li>Pedido por WhatsApp</li></ul>
+  </section>
+  <div class="seccion">
+<section class="panel" data-kit="presupuesto">
+  <header class="panel__cabecera">
+    <h2 class="panel__titulo">Armá tu presupuesto</h2>
+    <p class="panel__nota">Elegí cantidades y el total se calcula solo.</p>
+  </header>
+  <section class="items" data-items>
+      <div class="item" data-precio="380000" data-nombre="Alquiler 5 h">
+        <span class="item__nombre">Alquiler 5 h</span>
+        <span class="item__precio">$ 380.000</span>
+        <div class="item__cant">
+          <button type="button" data-paso="-1" aria-label="Quitar un Alquiler 5 h">−</button>
+          <output aria-live="polite">0</output>
+          <button type="button" data-paso="1" aria-label="Agregar un Alquiler 5 h">+</button>
+        </div>
+      </div>
+      <div class="item" data-precio="9500" data-nombre="Servicio de catering">
+        <span class="item__nombre">Servicio de catering</span>
+        <span class="item__precio">$ 9.500</span>
+        <div class="item__cant">
+          <button type="button" data-paso="-1" aria-label="Quitar un Servicio de catering">−</button>
+          <output aria-live="polite">0</output>
+          <button type="button" data-paso="1" aria-label="Agregar un Servicio de catering">+</button>
+        </div>
+      </div>
+      <div class="item" data-precio="120000" data-nombre="Decoración">
+        <span class="item__nombre">Decoración</span>
+        <span class="item__precio">$ 120.000</span>
+        <div class="item__cant">
+          <button type="button" data-paso="-1" aria-label="Quitar un Decoración">−</button>
+          <output aria-live="polite">0</output>
+          <button type="button" data-paso="1" aria-label="Agregar un Decoración">+</button>
+        </div>
+      </div>
+      <div class="item" data-precio="85000" data-nombre="Sonido y luces">
+        <span class="item__nombre">Sonido y luces</span>
+        <span class="item__precio">$ 85.000</span>
+        <div class="item__cant">
+          <button type="button" data-paso="-1" aria-label="Quitar un Sonido y luces">−</button>
+          <output aria-live="polite">0</output>
+          <button type="button" data-paso="1" aria-label="Agregar un Sonido y luces">+</button>
+        </div>
+      </div>
+      <div class="item" data-precio="25000" data-nombre="Limpieza">
+        <span class="item__nombre">Limpieza</span>
+        <span class="item__precio">$ 25.000</span>
+        <div class="item__cant">
+          <button type="button" data-paso="-1" aria-label="Quitar un Limpieza">−</button>
+          <output aria-live="polite">0</output>
+          <button type="button" data-paso="1" aria-label="Agregar un Limpieza">+</button>
+        </div>
+      </div>
+  </section>
+  <ul class="lineas" data-lineas hidden></ul>
+  <footer class="total">
+    <span class="total__rotulo">Total estimado</span>
+    <span class="total__valor" data-total>$ 0</span>
+    <span class="total__detalle" data-detalle>Todavía no elegiste nada</span>
+  </footer>
+  <button type="button" class="btn btn--primario btn--bloque" data-accion-wa disabled>
+    Pedir por WhatsApp
+  </button>
+</section>
+  </div>
+  <div class="aviso">
+  <span class="aviso__punto" aria-hidden="true"></span>
+  <p>Demo con datos de ejemplo: los precios son plausibles, no cotizaciones reales.
+  Con la activación se cambian por los del negocio.</p>
+</div>
+</main>
+<footer class="pie">
+  <div class="contenedor contenedor--angosto pie__interior">
+    <span><strong>Salón de fiestas</strong> · demo de Franco Paredes · Diseño y desarrollo</span>
+    <a href="https://wa.me/5492915275183?text=Hola%21%20Vi%20la%20demo%20de%20Sal%C3%B3n%20de%20fiestas%20%28Eventos%20y%20turismo%29%20y%20quiero%20la%20activaci%C3%B3n." target="_blank" rel="noopener">Pedila por WhatsApp</a>
+  </div>
+</footer>
+<script>window.__APP__ = {"marca": "Franco Paredes", "telefono": "5492915275183", "rubro": "Eventos y turismo", "vertical": "Salón de fiestas", "kit": "presupuesto", "formula": "invitados*precio+alquiler", "salida": {"sufijo": "ARS", "decimales": 0, "nota": "El salón se reserva con seña y contrato."}};</script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

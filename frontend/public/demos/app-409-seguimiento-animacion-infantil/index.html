@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Animación infantil · Seguimiento · Franco Paredes</title>
+<meta name="description" content="Ingresá el código que te dieron y mirá en qué paso está tu trabajo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/estilos.css">
+</head>
+<body class="paleta-cielo">
+<a class="solo-lector" href="#contenido">Ir al contenido</a>
+<header class="barra">
+  <div class="contenedor barra__interior">
+    <a class="marca" href="/apps/">
+      <span class="marca__ini" aria-hidden="true">FP</span>
+      <span class="marca__txt">Franco Paredes</span>
+    </a>
+    <span class="etiqueta">Seguimiento</span>
+    <div class="barra__accion">
+      <a class="btn btn--fantasma btn--chico barra__volver" href="/apps/" aria-label="Volver al catálogo">
+        <span aria-hidden="true">←</span>
+        <span class="barra__volver-txt">Volver al catálogo</span>
+      </a>
+    </div>
+  </div>
+</header>
+<main id="contenido" class="contenedor contenedor--angosto">
+  <section class="heroe">
+    <p class="sobre">Eventos y turismo</p>
+    <h1>Seguí el estado de tu fiestas y eventos</h1>
+    <p class="heroe__bajada">Ingresá el código que te dieron y mirá en qué paso está tu trabajo.</p>
+    <ul class="senales"><li>Estado claro</li><li>Sin llamar</li><li>Aviso por WhatsApp</li></ul>
+  </section>
+  <div class="seccion">
+<section class="panel" data-kit="seguimiento">
+  <header class="panel__cabecera">
+    <h2 class="panel__titulo">Consultá tu pedido</h2>
+    <p class="panel__nota">Ingresá el código que te dieron al dejarlo.</p>
+  </header>
+  <section class="fila">
+    <div class="campo">
+      <label class="campo__etiqueta" for="codigo">Código de seguimiento</label>
+      <input class="campo__control" id="codigo" type="text" data-codigo
+             placeholder="Ej.: BH-1042" autocomplete="off">
+    </div>
+    <button type="button" class="btn btn--primario" data-consultar>Consultar estado</button>
+  </section>
+  <section data-seguimiento hidden>
+    <p class="estado estado--pendiente" data-estado></p>
+    <ol class="timeline">
+      <li data-hecho="1">
+        <span class="timeline__titulo">Pedido recibido</span><br>
+        <span class="timeline__hora">Apenas llega el pedido</span>
+      </li>
+      <li data-hecho="0">
+        <span class="timeline__titulo">En revisión</span><br>
+        <span class="timeline__hora">Revisamos qué necesita</span>
+      </li>
+      <li data-hecho="0">
+        <span class="timeline__titulo">En proceso</span><br>
+        <span class="timeline__hora">Estamos trabajando en eso</span>
+      </li>
+      <li data-hecho="0">
+        <span class="timeline__titulo">Listo</span><br>
+        <span class="timeline__hora">Podés retirarlo o coordinar entrega</span>
+      </li>
+    </ol>
+    <p class="resultado__nota" data-estado-detalle></p>
+  </section>
+</section>
+  </div>
+  <div class="aviso">
+  <span class="aviso__punto" aria-hidden="true"></span>
+  <p>Demo con datos de ejemplo: los precios son plausibles, no cotizaciones reales.
+  Con la activación se cambian por los del negocio.</p>
+</div>
+</main>
+<footer class="pie">
+  <div class="contenedor contenedor--angosto pie__interior">
+    <span><strong>Animación infantil</strong> · demo de Franco Paredes · Diseño y desarrollo</span>
+    <a href="https://wa.me/5492915275183?text=Hola%21%20Vi%20la%20demo%20de%20Animaci%C3%B3n%20infantil%20%28Eventos%20y%20turismo%29%20y%20quiero%20la%20activaci%C3%B3n." target="_blank" rel="noopener">Pedila por WhatsApp</a>
+  </div>
+</footer>
+<script>window.__APP__ = {"marca": "Franco Paredes", "telefono": "5492915275183", "rubro": "Eventos y turismo", "vertical": "Animación infantil", "kit": "seguimiento", "formula": "horas*valor+personajes*p_pers", "salida": {"sufijo": "ARS", "decimales": 0, "nota": "Cada personaje requiere un animador adicional."}};</script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

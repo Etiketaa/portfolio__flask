@@ -1,10 +1,10 @@
 import { Code2, Github, Linkedin, Mail } from "lucide-react";
 
 const quickLinks = [
-  { href: "#habilidades", label: "Capacidades" },
-  { href: "#proyectos", label: "Proyectos" },
-  { href: "#proceso", label: "Proceso" },
-  { href: "#contacto", label: "Contacto" },
+  { id: "habilidades", label: "Capacidades" },
+  { id: "proyectos", label: "Proyectos" },
+  { id: "proceso", label: "Proceso" },
+  { id: "contacto", label: "Contacto" },
 ];
 
 const socials = [
@@ -13,13 +13,13 @@ const socials = [
   { href: "mailto:francoparedes1992@gmail.com", label: "Email", icon: Mail },
 ];
 
-export default function Footer() {
+export default function Footer({ base = "" }) {
   return (
     <footer className="border-t border-border bg-canvas" role="contentinfo">
       <div className="container py-12">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
           <div className="lg:col-span-2">
-            <a href="#inicio" className="inline-flex items-center gap-2 font-display font-black text-lg text-ink">
+            <a href={`${base}#inicio`} className="inline-flex items-center gap-2 font-display font-black text-lg text-ink">
               <span className="flex items-center justify-center w-8 h-8 border-2 border-border bg-surface flex items-center justify-center">
                 <Code2 size={18} className="text-primary" aria-hidden="true" />
               </span>
@@ -35,9 +35,9 @@ export default function Footer() {
             <h3 className="font-display font-bold text-sm text-ink mb-3">Navegación</h3>
             <ul className="space-y-2">
               {quickLinks.map((link) => (
-                <li key={link.href}>
+                <li key={link.id}>
                   <a
-                    href={link.href}
+                    href={`${base}#${link.id}`}
                     className="font-body text-sm text-ink-muted hover:text-primary brutalist-interactive"
                   >
                     {link.label}

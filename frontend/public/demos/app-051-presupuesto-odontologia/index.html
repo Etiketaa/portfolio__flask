@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Consultorio odontológico · Presupuesto · Franco Paredes</title>
+<meta name="description" content="Elegí lo que necesitás, el total se calcula solo y lo mandás por WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/estilos.css">
+</head>
+<body class="paleta-indigo">
+<a class="solo-lector" href="#contenido">Ir al contenido</a>
+<header class="barra">
+  <div class="contenedor barra__interior">
+    <a class="marca" href="/apps/">
+      <span class="marca__ini" aria-hidden="true">FP</span>
+      <span class="marca__txt">Franco Paredes</span>
+    </a>
+    <span class="etiqueta">Presupuesto</span>
+    <div class="barra__accion">
+      <a class="btn btn--fantasma btn--chico barra__volver" href="/apps/" aria-label="Volver al catálogo">
+        <span aria-hidden="true">←</span>
+        <span class="barra__volver-txt">Volver al catálogo</span>
+      </a>
+    </div>
+  </div>
+</header>
+<main id="contenido" class="contenedor contenedor--angosto">
+  <section class="heroe">
+    <p class="sobre">Salud</p>
+    <h1>Cotizá tu consultas y tratamientos en 30 segundos</h1>
+    <p class="heroe__bajada">Elegí lo que necesitás, el total se calcula solo y lo mandás por WhatsApp.</p>
+    <ul class="senales"><li>Precios a la vista</li><li>Total automático</li><li>Pedido por WhatsApp</li></ul>
+  </section>
+  <div class="seccion">
+<section class="panel" data-kit="presupuesto">
+  <header class="panel__cabecera">
+    <h2 class="panel__titulo">Armá tu presupuesto</h2>
+    <p class="panel__nota">Elegí cantidades y el total se calcula solo.</p>
+  </header>
+  <section class="items" data-items>
+      <div class="item" data-precio="18000" data-nombre="Consulta y diagnóstico">
+        <span class="item__nombre">Consulta y diagnóstico</span>
+        <span class="item__precio">$ 18.000</span>
+        <div class="item__cant">
+          <button type="button" data-paso="-1" aria-label="Quitar un Consulta y diagnóstico">−</button>
+          <output aria-live="polite">0</output>
+          <button type="button" data-paso="1" aria-label="Agregar un Consulta y diagnóstico">+</button>
+        </div>
+      </div>
+      <div class="item" data-precio="32000" data-nombre="Limpieza dental">
+        <span class="item__nombre">Limpieza dental</span>
+        <span class="item__precio">$ 32.000</span>
+        <div class="item__cant">
+          <button type="button" data-paso="-1" aria-label="Quitar un Limpieza dental">−</button>
+          <output aria-live="polite">0</output>
+          <button type="button" data-paso="1" aria-label="Agregar un Limpieza dental">+</button>
+        </div>
+      </div>
+      <div class="item" data-precio="95000" data-nombre="Blanqueamiento">
+        <span class="item__nombre">Blanqueamiento</span>
+        <span class="item__precio">$ 95.000</span>
+        <div class="item__cant">
+          <button type="button" data-paso="-1" aria-label="Quitar un Blanqueamiento">−</button>
+          <output aria-live="polite">0</output>
+          <button type="button" data-paso="1" aria-label="Agregar un Blanqueamiento">+</button>
+        </div>
+      </div>
+      <div class="item" data-precio="45000" data-nombre="Extracción simple">
+        <span class="item__nombre">Extracción simple</span>
+        <span class="item__precio">$ 45.000</span>
+        <div class="item__cant">
+          <button type="button" data-paso="-1" aria-label="Quitar un Extracción simple">−</button>
+          <output aria-live="polite">0</output>
+          <button type="button" data-paso="1" aria-label="Agregar un Extracción simple">+</button>
+        </div>
+      </div>
+      <div class="item" data-precio="12000" data-nombre="Control">
+        <span class="item__nombre">Control</span>
+        <span class="item__precio">$ 12.000</span>
+        <div class="item__cant">
+          <button type="button" data-paso="-1" aria-label="Quitar un Control">−</button>
+          <output aria-live="polite">0</output>
+          <button type="button" data-paso="1" aria-label="Agregar un Control">+</button>
+        </div>
+      </div>
+  </section>
+  <ul class="lineas" data-lineas hidden></ul>
+  <footer class="total">
+    <span class="total__rotulo">Total estimado</span>
+    <span class="total__valor" data-total>$ 0</span>
+    <span class="total__detalle" data-detalle>Todavía no elegiste nada</span>
+  </footer>
+  <button type="button" class="btn btn--primario btn--bloque" data-accion-wa disabled>
+    Pedir por WhatsApp
+  </button>
+</section>
+  </div>
+  <div class="aviso">
+  <span class="aviso__punto" aria-hidden="true"></span>
+  <p>Demo con datos de ejemplo: los precios son plausibles, no cotizaciones reales.
+  Con la activación se cambian por los del negocio.</p>
+</div>
+</main>
+<footer class="pie">
+  <div class="contenedor contenedor--angosto pie__interior">
+    <span><strong>Consultorio odontológico</strong> · demo de Franco Paredes · Diseño y desarrollo</span>
+    <a href="https://wa.me/5492915275183?text=Hola%21%20Vi%20la%20demo%20de%20Consultorio%20odontol%C3%B3gico%20%28Salud%29%20y%20quiero%20la%20activaci%C3%B3n." target="_blank" rel="noopener">Pedila por WhatsApp</a>
+  </div>
+</footer>
+<script>window.__APP__ = {"marca": "Franco Paredes", "telefono": "5492915275183", "rubro": "Salud", "vertical": "Consultorio odontológico", "kit": "presupuesto", "formula": "tratamientos*valor/cuotas", "salida": {"sufijo": "ARS", "decimales": 0, "nota": "El plan de cuotas se acuerda en la consulta."}};</script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

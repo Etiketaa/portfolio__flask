@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Transporte de carga · Simulador · Franco Paredes</title>
+<meta name="description" content="Movés los valores y ves el resultado al instante, con la fórmula de tu rubro.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/estilos.css">
+</head>
+<body class="paleta-petroleo">
+<a class="solo-lector" href="#contenido">Ir al contenido</a>
+<header class="barra">
+  <div class="contenedor barra__interior">
+    <a class="marca" href="/apps/">
+      <span class="marca__ini" aria-hidden="true">FP</span>
+      <span class="marca__txt">Franco Paredes</span>
+    </a>
+    <span class="etiqueta">Simulador</span>
+    <div class="barra__accion">
+      <a class="btn btn--fantasma btn--chico barra__volver" href="/apps/" aria-label="Volver al catálogo">
+        <span aria-hidden="true">←</span>
+        <span class="barra__volver-txt">Volver al catálogo</span>
+      </a>
+    </div>
+  </div>
+</header>
+<main id="contenido" class="contenedor contenedor--angosto">
+  <section class="heroe">
+    <p class="sobre">Logística y B2B</p>
+    <h1>Calculá antes de consultar</h1>
+    <p class="heroe__bajada">Movés los valores y ves el resultado al instante, con la fórmula de tu rubro.</p>
+    <ul class="senales"><li>Cálculo al instante</li><li>Valores orientativos</li><li>Consulta directa</li></ul>
+  </section>
+  <div class="seccion">
+<section class="panel" data-kit="calculadora">
+  <header class="panel__cabecera">
+    <h2 class="panel__titulo">Costo del viaje</h2>
+    <p class="panel__nota">Movés los valores y el resultado se actualiza al instante.</p>
+  </header>
+  <section class="fila fila--2" data-campo>
+      <div class="campo">
+        <label class="campo__etiqueta" for="c-km">Kilómetros</label>
+        <input class="campo__control" id="c-km" type="number" inputmode="decimal"
+               data-clave="km" data-etiqueta="Kilómetros"
+               data-unidad="km"
+               min="1" max="2000" step="10"
+               value="150">
+      </div>
+      <div class="campo">
+        <label class="campo__etiqueta" for="c-precio">Precio por kilómetro</label>
+        <input class="campo__control" id="c-precio" type="number" inputmode="decimal"
+               data-clave="precio" data-etiqueta="Precio por kilómetro"
+               data-unidad="$"
+               min="500" max="2000" step="50"
+               value="1100">
+      </div>
+      <div class="campo">
+        <label class="campo__etiqueta" for="c-base">Base de carga</label>
+        <input class="campo__control" id="c-base" type="number" inputmode="decimal"
+               data-clave="base" data-etiqueta="Base de carga"
+               data-unidad="$"
+               min="0" max="300000" step="10000"
+               value="85000">
+      </div>
+  </section>
+  <section class="oferta">
+    <div class="oferta__precio"><span data-resultado>0</span> <small data-sufijo>ARS</small></div>
+  </section>
+  <p class="resultado__nota" data-nota-calculo>La base cubre el enganche y la documentación del viaje.</p>
+  <button type="button" class="btn btn--primario btn--bloque" data-accion-wa>
+    Mandar la simulación por WhatsApp
+  </button>
+</section>
+  </div>
+  <div class="aviso">
+  <span class="aviso__punto" aria-hidden="true"></span>
+  <p>Demo con datos de ejemplo: los precios son plausibles, no cotizaciones reales.
+  Con la activación se cambian por los del negocio.</p>
+</div>
+</main>
+<footer class="pie">
+  <div class="contenedor contenedor--angosto pie__interior">
+    <span><strong>Transporte de carga</strong> · demo de Franco Paredes · Diseño y desarrollo</span>
+    <a href="https://wa.me/5492915275183?text=Hola%21%20Vi%20la%20demo%20de%20Transporte%20de%20carga%20%28Log%C3%ADstica%20y%20B2B%29%20y%20quiero%20la%20activaci%C3%B3n." target="_blank" rel="noopener">Pedila por WhatsApp</a>
+  </div>
+</footer>
+<script>window.__APP__ = {"marca": "Franco Paredes", "telefono": "5492915275183", "rubro": "Logística y B2B", "vertical": "Transporte de carga", "kit": "calculadora", "formula": "km*precio+base", "salida": {"sufijo": "ARS", "decimales": 0, "nota": "La base cubre el enganche y la documentación del viaje."}};</script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

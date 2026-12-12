@@ -9,6 +9,52 @@ export const projectCategories = [
 
 export const projects = [
   {
+    id: "mini-apps",
+    slug: "mini-apps",
+    title: "Mini Apps para negocios",
+    tagline: "500 demos funcionales por rubro: cotizador, turnos, simulador, seguimiento y pedidos",
+    emoji: "🧩",
+    categories: ["fullstack", "frontend"],
+    featured: true,
+    year: "2026",
+    status: "active",
+    role: "Arquitectura, motor generador y sistema de diseño",
+    summary:
+      "Catálogo de 500 mini apps generadas desde 100 verticales × 5 necesidades. Cada demo calcula de verdad (precios, disponibilidad, fórmulas del rubro) y arma el pedido por WhatsApp. Un motor en Python produce todo el HTML desde una única fuente de datos.",
+    problem:
+      "Vender software a negocios chicos requiere demos que se vean propias y funcionen de verdad. Hacerlas a mano no escala ni se puede mantener.",
+    approach:
+      "Un motor en Python lee 100 verticales —cada una con sus precios, campos y fórmula— y genera HTML plano: 500 páginas con un sistema de diseño compartido, sin build, sin dependencias y sin backend.",
+    outcome:
+      "500 demos navegables con capturas reales, buscador y filtros por rubro y kit, publicadas dentro del portfolio y listas para activar con la marca de cada cliente.",
+    highlights: [
+      "100 verticales con datos, precios y fórmula propios",
+      "5 kits funcionales: presupuesto, turnos, simulador, seguimiento y pedidos",
+      "Catálogo con búsqueda, filtros y 500 capturas reales de las demos",
+      "Sistema de diseño con tokens, mobile-first y demos sin librerías JS",
+      "Motor de generación reproducible: cambiar un dato y regenerar las 500",
+    ],
+    architecture: [
+      { layer: "Interfaz", tech: "HTML · CSS · JavaScript plano" },
+      { layer: "Generación", tech: "Python 3.12 · motor de plantillas" },
+      { layer: "Diseño", tech: "Tokens CSS · 10 paletas por rubro" },
+      { layer: "Capturas", tech: "Playwright · WebP 960×600" },
+      { layer: "Deploy", tech: "Vercel · /apps + /demos" },
+    ],
+    stack: {
+      frontend: ["HTML", "CSS", "JavaScript"],
+      backend: ["Python"],
+      database: [],
+      infra: ["Vercel"],
+    },
+    metrics: [
+      { value: "500", label: "mini apps generadas" },
+      { value: "100", label: "verticales con datos propios" },
+      { value: "5", label: "kits funcionales" },
+    ],
+    links: { deploy: "/apps/", repo: "" },
+  },
+  {
     id: "fullshine",
     slug: "fullshine-detailing",
     title: "Fullshine Detailing",

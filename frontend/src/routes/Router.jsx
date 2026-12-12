@@ -2,6 +2,7 @@ import { lazy, Suspense } from "react";
 import { createBrowserRouter } from "react-router-dom";
 import Loading from "../components/common/loading/Loading";
 const Home = lazy(() => import("../pages/Home"));
+const Apps = lazy(() => import("../pages/Apps"));
 const WorkDetail = lazy(() => import("../pages/WorkDetail"));
 const Main = lazy(() => import("../layouts/Main"));
 
@@ -24,6 +25,10 @@ export const router = createBrowserRouter(
         {
           path: "work/:slug",
           element: <WorkDetail />,
+        },
+        {
+          path: "apps",
+          element: <Apps />,
         },
       ],
     },

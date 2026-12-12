@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pet shop · Pedidos · Franco Paredes</title>
+<meta name="description" content="Sumá productos al carrito y mandá el pedido listo por WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/estilos.css">
+</head>
+<body class="paleta-ocre">
+<a class="solo-lector" href="#contenido">Ir al contenido</a>
+<header class="barra">
+  <div class="contenedor barra__interior">
+    <a class="marca" href="/apps/">
+      <span class="marca__ini" aria-hidden="true">FP</span>
+      <span class="marca__txt">Franco Paredes</span>
+    </a>
+    <span class="etiqueta">Pedidos</span>
+    <div class="barra__accion">
+      <a class="btn btn--fantasma btn--chico barra__volver" href="/apps/" aria-label="Volver al catálogo">
+        <span aria-hidden="true">←</span>
+        <span class="barra__volver-txt">Volver al catálogo</span>
+      </a>
+    </div>
+  </div>
+</header>
+<main id="contenido" class="contenedor contenedor--angosto">
+  <section class="heroe">
+    <p class="sobre">Comercio</p>
+    <h1>Armá tu pedido de alimentos y accesorios</h1>
+    <p class="heroe__bajada">Sumá productos al carrito y mandá el pedido listo por WhatsApp.</p>
+    <ul class="senales"><li>Catálogo con precios</li><li>Carrito simple</li><li>Pedido armado</li></ul>
+  </section>
+  <div class="seccion">
+<section class="panel" data-kit="pedido">
+  <header class="panel__cabecera">
+    <h2 class="panel__titulo">Armá tu pedido</h2>
+    <p class="panel__nota">Sumá productos y mandá el pedido listo por WhatsApp.</p>
+  </header>
+  <section class="items" data-items>
+      <div class="item" data-precio="38000" data-nombre="Alimento 10 kg">
+        <span class="item__nombre">Alimento 10 kg</span>
+        <span class="item__precio">$ 38.000</span>
+        <div class="item__cant">
+          <button type="button" data-paso="-1" aria-label="Quitar un Alimento 10 kg">−</button>
+          <output aria-live="polite">0</output>
+          <button type="button" data-paso="1" aria-label="Agregar un Alimento 10 kg">+</button>
+        </div>
+      </div>
+      <div class="item" data-precio="52000" data-nombre="Alimento 15 kg">
+        <span class="item__nombre">Alimento 15 kg</span>
+        <span class="item__precio">$ 52.000</span>
+        <div class="item__cant">
+          <button type="button" data-paso="-1" aria-label="Quitar un Alimento 15 kg">−</button>
+          <output aria-live="polite">0</output>
+          <button type="button" data-paso="1" aria-label="Agregar un Alimento 15 kg">+</button>
+        </div>
+      </div>
+      <div class="item" data-precio="12000" data-nombre="Baño">
+        <span class="item__nombre">Baño</span>
+        <span class="item__precio">$ 12.000</span>
+        <div class="item__cant">
+          <button type="button" data-paso="-1" aria-label="Quitar un Baño">−</button>
+          <output aria-live="polite">0</output>
+          <button type="button" data-paso="1" aria-label="Agregar un Baño">+</button>
+        </div>
+      </div>
+      <div class="item" data-precio="9500" data-nombre="Collar">
+        <span class="item__nombre">Collar</span>
+        <span class="item__precio">$ 9.500</span>
+        <div class="item__cant">
+          <button type="button" data-paso="-1" aria-label="Quitar un Collar">−</button>
+          <output aria-live="polite">0</output>
+          <button type="button" data-paso="1" aria-label="Agregar un Collar">+</button>
+        </div>
+      </div>
+      <div class="item" data-precio="6800" data-nombre="Juguete">
+        <span class="item__nombre">Juguete</span>
+        <span class="item__precio">$ 6.800</span>
+        <div class="item__cant">
+          <button type="button" data-paso="-1" aria-label="Quitar un Juguete">−</button>
+          <output aria-live="polite">0</output>
+          <button type="button" data-paso="1" aria-label="Agregar un Juguete">+</button>
+        </div>
+      </div>
+  </section>
+  <ul class="lineas" data-lineas hidden></ul>
+  <footer class="total">
+    <span class="total__rotulo">Total estimado</span>
+    <span class="total__valor" data-total>$ 0</span>
+    <span class="total__detalle" data-detalle>Todavía no elegiste nada</span>
+  </footer>
+  <button type="button" class="btn btn--primario btn--bloque" data-accion-wa disabled>
+    Pedir por WhatsApp
+  </button>
+</section>
+  </div>
+  <div class="aviso">
+  <span class="aviso__punto" aria-hidden="true"></span>
+  <p>Demo con datos de ejemplo: los precios son plausibles, no cotizaciones reales.
+  Con la activación se cambian por los del negocio.</p>
+</div>
+</main>
+<footer class="pie">
+  <div class="contenedor contenedor--angosto pie__interior">
+    <span><strong>Pet shop</strong> · demo de Franco Paredes · Diseño y desarrollo</span>
+    <a href="https://wa.me/5492915275183?text=Hola%21%20Vi%20la%20demo%20de%20Pet%20shop%20%28Comercio%29%20y%20quiero%20la%20activaci%C3%B3n." target="_blank" rel="noopener">Pedila por WhatsApp</a>
+  </div>
+</footer>
+<script>window.__APP__ = {"marca": "Franco Paredes", "telefono": "5492915275183", "rubro": "Comercio", "vertical": "Pet shop", "kit": "pedidos", "formula": "productos*precio+envio", "salida": {"sufijo": "ARS", "decimales": 0, "nota": "El envío es gratis a partir de cierto monto."}};</script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

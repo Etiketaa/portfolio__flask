@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corralón · Pedidos · Franco Paredes</title>
+<meta name="description" content="Sumá productos al carrito y mandá el pedido listo por WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/estilos.css">
+</head>
+<body class="paleta-ocre">
+<a class="solo-lector" href="#contenido">Ir al contenido</a>
+<header class="barra">
+  <div class="contenedor barra__interior">
+    <a class="marca" href="/apps/">
+      <span class="marca__ini" aria-hidden="true">FP</span>
+      <span class="marca__txt">Franco Paredes</span>
+    </a>
+    <span class="etiqueta">Pedidos</span>
+    <div class="barra__accion">
+      <a class="btn btn--fantasma btn--chico barra__volver" href="/apps/" aria-label="Volver al catálogo">
+        <span aria-hidden="true">←</span>
+        <span class="barra__volver-txt">Volver al catálogo</span>
+      </a>
+    </div>
+  </div>
+</header>
+<main id="contenido" class="contenedor contenedor--angosto">
+  <section class="heroe">
+    <p class="sobre">Comercio</p>
+    <h1>Armá tu pedido de áridos y materiales de obra</h1>
+    <p class="heroe__bajada">Sumá productos al carrito y mandá el pedido listo por WhatsApp.</p>
+    <ul class="senales"><li>Catálogo con precios</li><li>Carrito simple</li><li>Pedido armado</li></ul>
+  </section>
+  <div class="seccion">
+<section class="panel" data-kit="pedido">
+  <header class="panel__cabecera">
+    <h2 class="panel__titulo">Armá tu pedido</h2>
+    <p class="panel__nota">Sumá productos y mandá el pedido listo por WhatsApp.</p>
+  </header>
+  <section class="items" data-items>
+      <div class="item" data-precio="38000" data-nombre="Arena por m³">
+        <span class="item__nombre">Arena por m³</span>
+        <span class="item__precio">$ 38.000</span>
+        <div class="item__cant">
+          <button type="button" data-paso="-1" aria-label="Quitar un Arena por m³">−</button>
+          <output aria-live="polite">0</output>
+          <button type="button" data-paso="1" aria-label="Agregar un Arena por m³">+</button>
+        </div>
+      </div>
+      <div class="item" data-precio="42000" data-nombre="Piedra por m³">
+        <span class="item__nombre">Piedra por m³</span>
+        <span class="item__precio">$ 42.000</span>
+        <div class="item__cant">
+          <button type="button" data-paso="-1" aria-label="Quitar un Piedra por m³">−</button>
+          <output aria-live="polite">0</output>
+          <button type="button" data-paso="1" aria-label="Agregar un Piedra por m³">+</button>
+        </div>
+      </div>
+      <div class="item" data-precio="280000" data-nombre="Cemento por pallet">
+        <span class="item__nombre">Cemento por pallet</span>
+        <span class="item__precio">$ 280.000</span>
+        <div class="item__cant">
+          <button type="button" data-paso="-1" aria-label="Quitar un Cemento por pallet">−</button>
+          <output aria-live="polite">0</output>
+          <button type="button" data-paso="1" aria-label="Agregar un Cemento por pallet">+</button>
+        </div>
+      </div>
+      <div class="item" data-precio="185000" data-nombre="Ladrillo por millar">
+        <span class="item__nombre">Ladrillo por millar</span>
+        <span class="item__precio">$ 185.000</span>
+        <div class="item__cant">
+          <button type="button" data-paso="-1" aria-label="Quitar un Ladrillo por millar">−</button>
+          <output aria-live="polite">0</output>
+          <button type="button" data-paso="1" aria-label="Agregar un Ladrillo por millar">+</button>
+        </div>
+      </div>
+      <div class="item" data-precio="18000" data-nombre="Hierro por barra">
+        <span class="item__nombre">Hierro por barra</span>
+        <span class="item__precio">$ 18.000</span>
+        <div class="item__cant">
+          <button type="button" data-paso="-1" aria-label="Quitar un Hierro por barra">−</button>
+          <output aria-live="polite">0</output>
+          <button type="button" data-paso="1" aria-label="Agregar un Hierro por barra">+</button>
+        </div>
+      </div>
+  </section>
+  <ul class="lineas" data-lineas hidden></ul>
+  <footer class="total">
+    <span class="total__rotulo">Total estimado</span>
+    <span class="total__valor" data-total>$ 0</span>
+    <span class="total__detalle" data-detalle>Todavía no elegiste nada</span>
+  </footer>
+  <button type="button" class="btn btn--primario btn--bloque" data-accion-wa disabled>
+    Pedir por WhatsApp
+  </button>
+</section>
+  </div>
+  <div class="aviso">
+  <span class="aviso__punto" aria-hidden="true"></span>
+  <p>Demo con datos de ejemplo: los precios son plausibles, no cotizaciones reales.
+  Con la activación se cambian por los del negocio.</p>
+</div>
+</main>
+<footer class="pie">
+  <div class="contenedor contenedor--angosto pie__interior">
+    <span><strong>Corralón</strong> · demo de Franco Paredes · Diseño y desarrollo</span>
+    <a href="https://wa.me/5492915275183?text=Hola%21%20Vi%20la%20demo%20de%20Corral%C3%B3n%20%28Comercio%29%20y%20quiero%20la%20activaci%C3%B3n." target="_blank" rel="noopener">Pedila por WhatsApp</a>
+  </div>
+</footer>
+<script>window.__APP__ = {"marca": "Franco Paredes", "telefono": "5492915275183", "rubro": "Comercio", "vertical": "Corralón", "kit": "pedidos", "formula": "m3*precio+flete", "salida": {"sufijo": "ARS", "decimales": 0, "nota": "El flete depende de la distancia y del acceso al domicilio."}};</script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

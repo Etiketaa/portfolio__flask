@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Packaging · Presupuesto · Franco Paredes</title>
+<meta name="description" content="Elegí lo que necesitás, el total se calcula solo y lo mandás por WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/estilos.css">
+</head>
+<body class="paleta-petroleo">
+<a class="solo-lector" href="#contenido">Ir al contenido</a>
+<header class="barra">
+  <div class="contenedor barra__interior">
+    <a class="marca" href="/apps/">
+      <span class="marca__ini" aria-hidden="true">FP</span>
+      <span class="marca__txt">Franco Paredes</span>
+    </a>
+    <span class="etiqueta">Presupuesto</span>
+    <div class="barra__accion">
+      <a class="btn btn--fantasma btn--chico barra__volver" href="/apps/" aria-label="Volver al catálogo">
+        <span aria-hidden="true">←</span>
+        <span class="barra__volver-txt">Volver al catálogo</span>
+      </a>
+    </div>
+  </div>
+</header>
+<main id="contenido" class="contenedor contenedor--angosto">
+  <section class="heroe">
+    <p class="sobre">Logística y B2B</p>
+    <h1>Cotizá tu envases y etiquetas en 30 segundos</h1>
+    <p class="heroe__bajada">Elegí lo que necesitás, el total se calcula solo y lo mandás por WhatsApp.</p>
+    <ul class="senales"><li>Precios a la vista</li><li>Total automático</li><li>Pedido por WhatsApp</li></ul>
+  </section>
+  <div class="seccion">
+<section class="panel" data-kit="presupuesto">
+  <header class="panel__cabecera">
+    <h2 class="panel__titulo">Armá tu presupuesto</h2>
+    <p class="panel__nota">Elegí cantidades y el total se calcula solo.</p>
+  </header>
+  <section class="items" data-items>
+      <div class="item" data-precio="850" data-nombre="Caja corrugada">
+        <span class="item__nombre">Caja corrugada</span>
+        <span class="item__precio">$ 850</span>
+        <div class="item__cant">
+          <button type="button" data-paso="-1" aria-label="Quitar un Caja corrugada">−</button>
+          <output aria-live="polite">0</output>
+          <button type="button" data-paso="1" aria-label="Agregar un Caja corrugada">+</button>
+        </div>
+      </div>
+      <div class="item" data-precio="1450" data-nombre="Caja impresa">
+        <span class="item__nombre">Caja impresa</span>
+        <span class="item__precio">$ 1.450</span>
+        <div class="item__cant">
+          <button type="button" data-paso="-1" aria-label="Quitar un Caja impresa">−</button>
+          <output aria-live="polite">0</output>
+          <button type="button" data-paso="1" aria-label="Agregar un Caja impresa">+</button>
+        </div>
+      </div>
+      <div class="item" data-precio="320" data-nombre="Bolsa kraft">
+        <span class="item__nombre">Bolsa kraft</span>
+        <span class="item__precio">$ 320</span>
+        <div class="item__cant">
+          <button type="button" data-paso="-1" aria-label="Quitar un Bolsa kraft">−</button>
+          <output aria-live="polite">0</output>
+          <button type="button" data-paso="1" aria-label="Agregar un Bolsa kraft">+</button>
+        </div>
+      </div>
+      <div class="item" data-precio="180" data-nombre="Etiqueta">
+        <span class="item__nombre">Etiqueta</span>
+        <span class="item__precio">$ 180</span>
+        <div class="item__cant">
+          <button type="button" data-paso="-1" aria-label="Quitar un Etiqueta">−</button>
+          <output aria-live="polite">0</output>
+          <button type="button" data-paso="1" aria-label="Agregar un Etiqueta">+</button>
+        </div>
+      </div>
+      <div class="item" data-precio="6500" data-nombre="Film stretch">
+        <span class="item__nombre">Film stretch</span>
+        <span class="item__precio">$ 6.500</span>
+        <div class="item__cant">
+          <button type="button" data-paso="-1" aria-label="Quitar un Film stretch">−</button>
+          <output aria-live="polite">0</output>
+          <button type="button" data-paso="1" aria-label="Agregar un Film stretch">+</button>
+        </div>
+      </div>
+  </section>
+  <ul class="lineas" data-lineas hidden></ul>
+  <footer class="total">
+    <span class="total__rotulo">Total estimado</span>
+    <span class="total__valor" data-total>$ 0</span>
+    <span class="total__detalle" data-detalle>Todavía no elegiste nada</span>
+  </footer>
+  <button type="button" class="btn btn--primario btn--bloque" data-accion-wa disabled>
+    Pedir por WhatsApp
+  </button>
+</section>
+  </div>
+  <div class="aviso">
+  <span class="aviso__punto" aria-hidden="true"></span>
+  <p>Demo con datos de ejemplo: los precios son plausibles, no cotizaciones reales.
+  Con la activación se cambian por los del negocio.</p>
+</div>
+</main>
+<footer class="pie">
+  <div class="contenedor contenedor--angosto pie__interior">
+    <span><strong>Packaging</strong> · demo de Franco Paredes · Diseño y desarrollo</span>
+    <a href="https://wa.me/5492915275183?text=Hola%21%20Vi%20la%20demo%20de%20Packaging%20%28Log%C3%ADstica%20y%20B2B%29%20y%20quiero%20la%20activaci%C3%B3n." target="_blank" rel="noopener">Pedila por WhatsApp</a>
+  </div>
+</footer>
+<script>window.__APP__ = {"marca": "Franco Paredes", "telefono": "5492915275183", "rubro": "Logística y B2B", "vertical": "Packaging", "kit": "presupuesto", "formula": "unidades*precio+matriz", "salida": {"sufijo": "ARS", "decimales": 0, "nota": "Los plazos dependen de la cantidad y del tipo de impresión."}};</script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

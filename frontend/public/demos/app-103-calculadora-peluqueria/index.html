@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Peluquería · Simulador · Franco Paredes</title>
+<meta name="description" content="Movés los valores y ves el resultado al instante, con la fórmula de tu rubro.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/estilos.css">
+</head>
+<body class="paleta-coral">
+<a class="solo-lector" href="#contenido">Ir al contenido</a>
+<header class="barra">
+  <div class="contenedor barra__interior">
+    <a class="marca" href="/apps/">
+      <span class="marca__ini" aria-hidden="true">FP</span>
+      <span class="marca__txt">Franco Paredes</span>
+    </a>
+    <span class="etiqueta">Simulador</span>
+    <div class="barra__accion">
+      <a class="btn btn--fantasma btn--chico barra__volver" href="/apps/" aria-label="Volver al catálogo">
+        <span aria-hidden="true">←</span>
+        <span class="barra__volver-txt">Volver al catálogo</span>
+      </a>
+    </div>
+  </div>
+</header>
+<main id="contenido" class="contenedor contenedor--angosto">
+  <section class="heroe">
+    <p class="sobre">Belleza y bienestar</p>
+    <h1>Calculá antes de consultar</h1>
+    <p class="heroe__bajada">Movés los valores y ves el resultado al instante, con la fórmula de tu rubro.</p>
+    <ul class="senales"><li>Cálculo al instante</li><li>Valores orientativos</li><li>Consulta directa</li></ul>
+  </section>
+  <div class="seccion">
+<section class="panel" data-kit="calculadora">
+  <header class="panel__cabecera">
+    <h2 class="panel__titulo">Costo estimado</h2>
+    <p class="panel__nota">Movés los valores y el resultado se actualiza al instante.</p>
+  </header>
+  <section class="fila fila--2" data-campo>
+      <div class="campo">
+        <label class="campo__etiqueta" for="c-servicios">Servicios</label>
+        <input class="campo__control" id="c-servicios" type="number" inputmode="decimal"
+               data-clave="servicios" data-etiqueta="Servicios"
+               data-unidad="u"
+               min="1" max="8" step="1"
+               value="1">
+      </div>
+      <div class="campo">
+        <label class="campo__etiqueta" for="c-valor">Valor promedio</label>
+        <input class="campo__control" id="c-valor" type="number" inputmode="decimal"
+               data-clave="valor" data-etiqueta="Valor promedio"
+               data-unidad="$"
+               min="6000" max="45000" step="500"
+               value="12500">
+      </div>
+      <div class="campo">
+        <label class="campo__etiqueta" for="c-propina">Propina</label>
+        <input class="campo__control" id="c-propina" type="number" inputmode="decimal"
+               data-clave="propina" data-etiqueta="Propina"
+               data-unidad="%"
+               min="0" max="20" step="5"
+               value="0">
+      </div>
+  </section>
+  <section class="oferta">
+    <div class="oferta__precio"><span data-resultado>0</span> <small data-sufijo>ARS</small></div>
+  </section>
+  <p class="resultado__nota" data-nota-calculo>El color puede variar según el largo y la técnica.</p>
+  <button type="button" class="btn btn--primario btn--bloque" data-accion-wa>
+    Mandar la simulación por WhatsApp
+  </button>
+</section>
+  </div>
+  <div class="aviso">
+  <span class="aviso__punto" aria-hidden="true"></span>
+  <p>Demo con datos de ejemplo: los precios son plausibles, no cotizaciones reales.
+  Con la activación se cambian por los del negocio.</p>
+</div>
+</main>
+<footer class="pie">
+  <div class="contenedor contenedor--angosto pie__interior">
+    <span><strong>Peluquería</strong> · demo de Franco Paredes · Diseño y desarrollo</span>
+    <a href="https://wa.me/5492915275183?text=Hola%21%20Vi%20la%20demo%20de%20Peluquer%C3%ADa%20%28Belleza%20y%20bienestar%29%20y%20quiero%20la%20activaci%C3%B3n." target="_blank" rel="noopener">Pedila por WhatsApp</a>
+  </div>
+</footer>
+<script>window.__APP__ = {"marca": "Franco Paredes", "telefono": "5492915275183", "rubro": "Belleza y bienestar", "vertical": "Peluquería", "kit": "calculadora", "formula": "servicios*valor*(1+propina/100)", "salida": {"sufijo": "ARS", "decimales": 0, "nota": "El color puede variar según el largo y la técnica."}};</script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

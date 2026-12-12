@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Estudio de uñas · Pedidos · Franco Paredes</title>
+<meta name="description" content="Sumá productos al carrito y mandá el pedido listo por WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/estilos.css">
+</head>
+<body class="paleta-coral">
+<a class="solo-lector" href="#contenido">Ir al contenido</a>
+<header class="barra">
+  <div class="contenedor barra__interior">
+    <a class="marca" href="/apps/">
+      <span class="marca__ini" aria-hidden="true">FP</span>
+      <span class="marca__txt">Franco Paredes</span>
+    </a>
+    <span class="etiqueta">Pedidos</span>
+    <div class="barra__accion">
+      <a class="btn btn--fantasma btn--chico barra__volver" href="/apps/" aria-label="Volver al catálogo">
+        <span aria-hidden="true">←</span>
+        <span class="barra__volver-txt">Volver al catálogo</span>
+      </a>
+    </div>
+  </div>
+</header>
+<main id="contenido" class="contenedor contenedor--angosto">
+  <section class="heroe">
+    <p class="sobre">Belleza y bienestar</p>
+    <h1>Armá tu pedido de manicura y pedicura</h1>
+    <p class="heroe__bajada">Sumá productos al carrito y mandá el pedido listo por WhatsApp.</p>
+    <ul class="senales"><li>Catálogo con precios</li><li>Carrito simple</li><li>Pedido armado</li></ul>
+  </section>
+  <div class="seccion">
+<section class="panel" data-kit="pedido">
+  <header class="panel__cabecera">
+    <h2 class="panel__titulo">Armá tu pedido</h2>
+    <p class="panel__nota">Sumá productos y mandá el pedido listo por WhatsApp.</p>
+  </header>
+  <section class="items" data-items>
+      <div class="item" data-precio="11000" data-nombre="Semipermanente">
+        <span class="item__nombre">Semipermanente</span>
+        <span class="item__precio">$ 11.000</span>
+        <div class="item__cant">
+          <button type="button" data-paso="-1" aria-label="Quitar un Semipermanente">−</button>
+          <output aria-live="polite">0</output>
+          <button type="button" data-paso="1" aria-label="Agregar un Semipermanente">+</button>
+        </div>
+      </div>
+      <div class="item" data-precio="14500" data-nombre="Kapping">
+        <span class="item__nombre">Kapping</span>
+        <span class="item__precio">$ 14.500</span>
+        <div class="item__cant">
+          <button type="button" data-paso="-1" aria-label="Quitar un Kapping">−</button>
+          <output aria-live="polite">0</output>
+          <button type="button" data-paso="1" aria-label="Agregar un Kapping">+</button>
+        </div>
+      </div>
+      <div class="item" data-precio="18000" data-nombre="Esculpidas">
+        <span class="item__nombre">Esculpidas</span>
+        <span class="item__precio">$ 18.000</span>
+        <div class="item__cant">
+          <button type="button" data-paso="-1" aria-label="Quitar un Esculpidas">−</button>
+          <output aria-live="polite">0</output>
+          <button type="button" data-paso="1" aria-label="Agregar un Esculpidas">+</button>
+        </div>
+      </div>
+      <div class="item" data-precio="13000" data-nombre="Pedicura">
+        <span class="item__nombre">Pedicura</span>
+        <span class="item__precio">$ 13.000</span>
+        <div class="item__cant">
+          <button type="button" data-paso="-1" aria-label="Quitar un Pedicura">−</button>
+          <output aria-live="polite">0</output>
+          <button type="button" data-paso="1" aria-label="Agregar un Pedicura">+</button>
+        </div>
+      </div>
+      <div class="item" data-precio="4500" data-nombre="Retiro">
+        <span class="item__nombre">Retiro</span>
+        <span class="item__precio">$ 4.500</span>
+        <div class="item__cant">
+          <button type="button" data-paso="-1" aria-label="Quitar un Retiro">−</button>
+          <output aria-live="polite">0</output>
+          <button type="button" data-paso="1" aria-label="Agregar un Retiro">+</button>
+        </div>
+      </div>
+  </section>
+  <ul class="lineas" data-lineas hidden></ul>
+  <footer class="total">
+    <span class="total__rotulo">Total estimado</span>
+    <span class="total__valor" data-total>$ 0</span>
+    <span class="total__detalle" data-detalle>Todavía no elegiste nada</span>
+  </footer>
+  <button type="button" class="btn btn--primario btn--bloque" data-accion-wa disabled>
+    Pedir por WhatsApp
+  </button>
+</section>
+  </div>
+  <div class="aviso">
+  <span class="aviso__punto" aria-hidden="true"></span>
+  <p>Demo con datos de ejemplo: los precios son plausibles, no cotizaciones reales.
+  Con la activación se cambian por los del negocio.</p>
+</div>
+</main>
+<footer class="pie">
+  <div class="contenedor contenedor--angosto pie__interior">
+    <span><strong>Estudio de uñas</strong> · demo de Franco Paredes · Diseño y desarrollo</span>
+    <a href="https://wa.me/5492915275183?text=Hola%21%20Vi%20la%20demo%20de%20Estudio%20de%20u%C3%B1as%20%28Belleza%20y%20bienestar%29%20y%20quiero%20la%20activaci%C3%B3n." target="_blank" rel="noopener">Pedila por WhatsApp</a>
+  </div>
+</footer>
+<script>window.__APP__ = {"marca": "Franco Paredes", "telefono": "5492915275183", "rubro": "Belleza y bienestar", "vertical": "Estudio de uñas", "kit": "pedidos", "formula": "turnos*valor+retiro", "salida": {"sufijo": "ARS", "decimales": 0, "nota": "El retiro se cobra solo si el trabajo anterior no fue del mismo salón."}};</script>
+<script src="../assets/app.js"></script>
+</body>
+</html>
