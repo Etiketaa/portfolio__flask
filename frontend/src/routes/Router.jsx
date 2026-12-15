@@ -27,7 +27,7 @@ export const router = createBrowserRouter(
           element: <WorkDetail />,
         },
         {
-          path: "apps",
+          path: "apps/*",
           element: <Apps />,
         },
       ],
