@@ -8,7 +8,7 @@ const navLinks = [
   { href: "#habilidades", label: "Capacidades", id: "habilidades" },
   { href: "#proyectos", label: "Proyectos", id: "proyectos" },
   { href: "#proceso", label: "Proceso", id: "proceso" },
-  { href: "/apps/", label: "Demos", id: "demos" },
+  { href: "/apps", label: "Demos", id: "demos" },
 ];
 
 export default function Navbar({ ruta = "inicio" }) {
