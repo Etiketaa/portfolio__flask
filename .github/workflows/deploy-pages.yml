@@ -1,8 +1,8 @@
 name: Deploy to GitHub Pages
 
+# Desactivado en push: el sitio se publica en Vercel (franparedes) y GitHub Pages no está habilitado.
+# Para usarlo, habilitá Pages (Settings → Pages → Source: GitHub Actions) y corrélo a mano.
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 
 permissions:
