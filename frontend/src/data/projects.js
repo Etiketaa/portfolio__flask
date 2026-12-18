@@ -52,6 +52,7 @@ export const projects = [
       { value: "100", label: "verticales con datos propios" },
       { value: "5", label: "kits funcionales" },
     ],
+    preview: "/images/projects/mini-apps.webp",
     links: { deploy: "/apps/", repo: "" },
   },
   {
@@ -100,6 +101,7 @@ export const projects = [
       { value: "12+", label: "tablas con RLS" },
       { value: "3", label: "pasos para reservar" },
     ],
+    preview: "/images/projects/fullshine.webp",
     links: { deploy: "https://fullshine-turnero.vercel.app", repo: "" },
   },
   {
@@ -329,6 +331,7 @@ export const projects = [
       { value: "3", label: "plataformas: iOS, Android, web" },
       { value: "60fps", label: "animaciones nativas" },
     ],
+    preview: "/images/projects/bithouse-dashboard.webp",
     links: { deploy: "https://bithouse-dashboard.vercel.app", repo: "https://github.com/Etiketaa/bit-house" },
   },
   {
@@ -371,6 +374,7 @@ export const projects = [
     metrics: [
       { value: "Real-time", label: "métricas de asistencia" },
     ],
+    preview: "/images/projects/ozgym.webp",
     links: { deploy: "https://ozgym.vercel.app", repo: "" },
   },
   {
@@ -409,6 +413,7 @@ export const projects = [
       infra: ["Vercel"],
     },
     metrics: [{ value: "Multi-tenant", label: "aislamiento por estudio" }],
+    preview: "/images/projects/upestudio.webp",
     links: { deploy: "https://upestudio.vercel.app", repo: "" },
   },
   {
@@ -446,6 +451,7 @@ export const projects = [
       infra: ["PythonAnywhere"],
     },
     metrics: [{ value: "Demo", label: "credenciales públicas de prueba" }],
+    preview: "/images/projects/gestor-flask.webp",
     links: { deploy: "https://fparedes92.pythonanywhere.com", repo: "" },
     demo: { user: "adminsdemo", pass: "admon1234" },
   },
@@ -529,6 +535,7 @@ export const projects = [
       integrations: ["Resend"],
     },
     metrics: [{ value: "Automático", label: "emails de confirmación" }],
+    preview: "/images/projects/vas.webp",
     links: { deploy: "https://vas-centro.vercel.app", repo: "https://github.com/Etiketaa/landing-vas" },
   },
   {
@@ -669,6 +676,7 @@ export const projects = [
       infra: ["Vercel"],
     },
     metrics: [{ value: "Estático", label: "sin backend, carga instantánea" }],
+    preview: "/images/projects/up-catalogo.webp",
     links: { deploy: "https://up-catalogo.vercel.app/", repo: "https://github.com/Etiketaa/Up-catalogo" },
   },
 ];

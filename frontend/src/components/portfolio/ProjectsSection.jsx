@@ -1,5 +1,5 @@
 import { useMemo, useState } from "react";
-import { ArrowUpRight, Github } from "lucide-react";
+import { ArrowUpRight, Github, Image as ImageIcon } from "lucide-react";
 import { Link } from "react-router-dom";
 import { projectCategories, projects } from "../../data/projects";
 import AnimatedSection from "../common/AnimatedSection";
@@ -74,6 +74,20 @@ function ProjectCard({ project, index }) {
 
   return (
     <Card variant="project" padding="md" className={rotateClass} style={{ '--rot': index % 2 === 0 ? '1deg' : '-1deg' }}>
+      {project.preview && (
+        <div className="mb-4 border-b-4 border-border bg-surface-muted overflow-hidden">
+          <img
+            src={project.preview}
+            alt={`Captura de ${project.title}`}
+            width={960}
+            height={600}
+            loading="lazy"
+            decoding="async"
+            className="w-full h-auto"
+          />
+        </div>
+      )}
+
       <div className="flex items-center justify-between mb-4">
         <div className="flex items-center gap-2">
           {project.status === "production" && (

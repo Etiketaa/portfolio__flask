@@ -94,6 +94,19 @@ export default function WorkDetail() {
         <article>
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-10 lg:gap-14">
             <div className="lg:col-span-2">
+              <div className="mb-8">
+                {project.preview && (
+                  <img
+                    src={project.preview}
+                    alt={`Captura de ${project.title}`}
+                    width={960}
+                    height={600}
+                    loading="eager"
+                    decoding="async"
+                    className="w-full h-auto border-4 border-border shadow-xl"
+                  />
+                )}
+              </div>
               <div
                 className="relative rounded-3xl overflow-hidden border border-border bg-gradient-to-br from-brand-500/15 via-canvas to-accent-500/15 p-10 md:p-14 text-center"
                 aria-hidden="true"
